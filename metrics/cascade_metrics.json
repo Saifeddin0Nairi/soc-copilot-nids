@@ -1,0 +1,164 @@
+{
+  "what": "Model A and Model B chained, scored on every flow of the held-out test split (seed 42 models)",
+  "flows": 378104,
+  "stage_1_confusion": [
+    [
+      307705,
+      6538
+    ],
+    [
+      166,
+      63695
+    ]
+  ],
+  "class_names": [
+    "Benign",
+    "Botnet",
+    "BruteForce",
+    "DoS/DDoS",
+    "Recon",
+    "WebAttack"
+  ],
+  "confusion_matrix": [
+    [
+      307705,
+      172,
+      89,
+      462,
+      4822,
+      993
+    ],
+    [
+      101,
+      196,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      1368,
+      0,
+      0,
+      0
+    ],
+    [
+      53,
+      1,
+      56,
+      48140,
+      6,
+      9
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      13591,
+      5
+    ],
+    [
+      8,
+      0,
+      8,
+      0,
+      1,
+      305
+    ]
+  ],
+  "accuracy": 0.982,
+  "macro_f1": 0.7897,
+  "per_class": {
+    "Benign": {
+      "precision": 0.9995,
+      "recall": 0.9792,
+      "f1": 0.9892
+    },
+    "Botnet": {
+      "precision": 0.5297,
+      "recall": 0.6599,
+      "f1": 0.5877
+    },
+    "BruteForce": {
+      "precision": 0.8994,
+      "recall": 0.9964,
+      "f1": 0.9454
+    },
+    "DoS/DDoS": {
+      "precision": 0.9903,
+      "recall": 0.9974,
+      "f1": 0.9939
+    },
+    "Recon": {
+      "precision": 0.7378,
+      "recall": 0.999,
+      "f1": 0.8488
+    },
+    "WebAttack": {
+      "precision": 0.2325,
+      "recall": 0.9472,
+      "f1": 0.3733
+    }
+  },
+  "missed_attacks_by_type": {
+    "Bot": {
+      "total": 291,
+      "missed": 98
+    },
+    "DDoS": {
+      "total": 19231,
+      "missed": 5
+    },
+    "DoS GoldenEye": {
+      "total": 1500,
+      "missed": 0
+    },
+    "DoS Hulk": {
+      "total": 25922,
+      "missed": 40
+    },
+    "DoS Slowhttptest": {
+      "total": 770,
+      "missed": 5
+    },
+    "DoS slowloris": {
+      "total": 838,
+      "missed": 3
+    },
+    "FTP-Patator": {
+      "total": 868,
+      "missed": 2
+    },
+    "Heartbleed": {
+      "total": 4,
+      "missed": 0
+    },
+    "Infiltration": {
+      "total": 6,
+      "missed": 3
+    },
+    "PortScan": {
+      "total": 13604,
+      "missed": 0
+    },
+    "SSH-Patator": {
+      "total": 505,
+      "missed": 2
+    },
+    "Web Attack - Brute Force": {
+      "total": 218,
+      "missed": 1
+    },
+    "Web Attack - Sql Injection": {
+      "total": 3,
+      "missed": 1
+    },
+    "Web Attack - XSS": {
+      "total": 101,
+      "missed": 6
+    }
+  }
+}
