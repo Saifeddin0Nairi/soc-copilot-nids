@@ -4,7 +4,7 @@ Two neural networks read network traffic. The first lets the harmless part pass,
 
 I am Saif Eddin Nairi, a final-year cybersecurity engineering student at EPI Sousse. This is my individual deep learning project for 2025/2026: I cleaned the data, trained the two networks and built the dashboard on my own.
 
-**Start with the [7-page report (PDF)](docs/SOC_Copilot_report.pdf).** It is written for managers and needs no technical background.
+**Start with the [7-page report](docs/report.md).** It is written for managers and needs no technical background. You can also [download it as a PDF](docs/SOC_Copilot_report.pdf?raw=true).
 
 ![A river of network traffic. 378,104 flows arrive mixed together, 307,871 are cleared and 70,233 are flagged and sorted into five kinds of attack.](docs/images/river.png)
 

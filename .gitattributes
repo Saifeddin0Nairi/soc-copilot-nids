@@ -7,3 +7,4 @@ sample_flows.csv -text
 *.keras binary
 *.pdf binary
 *.png binary
+*.webp binary
