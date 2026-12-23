@@ -127,8 +127,6 @@ Built with Python, TensorFlow and Keras, scikit-learn, Optuna, pandas, Streamlit
 [cicids2017-soc-analytics](https://github.com/Saifeddin0Nairi/cicids2017-soc-analytics) is my data analysis of the same traffic, with a Power BI dashboard. These labs come from the same deep learning course as SOC Copilot:
 
 - [nsl-kdd-autoencoder-ids](https://github.com/Saifeddin0Nairi/nsl-kdd-autoencoder-ids): catches attacks by learning only what normal traffic looks like
-- [phishing-website-ann](https://github.com/Saifeddin0Nairi/phishing-website-ann): spots phishing websites from 30 clues
-- [mnist-autoencoder](https://github.com/Saifeddin0Nairi/mnist-autoencoder): squeezes pictures into 32 numbers and spots what does not belong
 - [mnist-gan](https://github.com/Saifeddin0Nairi/mnist-gan): a network that learned to draw digits, the idea behind many deepfakes
 - [mnist-cnn-architectures](https://github.com/Saifeddin0Nairi/mnist-cnn-architectures): four network designs compared on the same digits
 - [cifar10-cnn](https://github.com/Saifeddin0Nairi/cifar10-cnn): recognises objects in very small pictures
