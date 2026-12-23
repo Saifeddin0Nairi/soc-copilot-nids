@@ -1,0 +1,226 @@
+{
+  "winner": "cnn",
+  "candidates_optuna_val_f1": {
+    "cnn": 0.9817270604516215,
+    "gru": 0.9801511718483511
+  },
+  "best_params": {
+    "filters_1": 128,
+    "filters_2": 128,
+    "kernel_size": 5,
+    "dense_units": 64,
+    "dropout": 0.4495541223585726,
+    "lr": 0.0002756089367758672,
+    "weight_decay": 2.4576596196920978e-05
+  },
+  "cnn_best_params": {
+    "filters_1": 128,
+    "filters_2": 128,
+    "kernel_size": 5,
+    "dense_units": 64,
+    "dropout": 0.4495541223585726,
+    "lr": 0.0002756089367758672,
+    "weight_decay": 2.4576596196920978e-05
+  },
+  "cnn_best_optuna_val_f1": 0.9817270604516215,
+  "gru_best_params": {
+    "gru_units": 128,
+    "dense_units": 32,
+    "dropout": 0.3192215907388437,
+    "lr": 0.0009824555664460595,
+    "weight_decay": 2.3237735649664124e-06
+  },
+  "gru_best_optuna_val_f1": 0.9801511718483511,
+  "final_seeds": [
+    42,
+    1337,
+    2025
+  ],
+  "per_seed_results": [
+    {
+      "seed": 42,
+      "val": {
+        "accuracy": 0.9828168969384085,
+        "precision": 0.954559784053796,
+        "recall": 0.9885769806607962,
+        "f1_macro": 0.9705142615355036,
+        "roc_auc": 0.9993148077012249
+      },
+      "test": {
+        "accuracy": 0.9822773628419694,
+        "precision": 0.9532047079261066,
+        "recall": 0.9883022981265073,
+        "f1_macro": 0.9696275943856218,
+        "roc_auc": 0.9993063266575892
+      }
+    },
+    {
+      "seed": 1337,
+      "val": {
+        "accuracy": 0.9635364873156592,
+        "precision": 0.924385230247069,
+        "recall": 0.9511695014991725,
+        "f1_macro": 0.9370657890384686,
+        "roc_auc": 0.9945768832743878
+      },
+      "test": {
+        "accuracy": 0.9625632101220828,
+        "precision": 0.9218355473088202,
+        "recall": 0.9510268923093093,
+        "f1_macro": 0.9355802836246603,
+        "roc_auc": 0.9944382820580211
+      }
+    },
+    {
+      "seed": 2025,
+      "val": {
+        "accuracy": 0.9820340435435753,
+        "precision": 0.954980737845383,
+        "recall": 0.9846748989089376,
+        "f1_macro": 0.9690246520392913,
+        "roc_auc": 0.9989372318468543
+      },
+      "test": {
+        "accuracy": 0.9814336796225377,
+        "precision": 0.9533986955747927,
+        "recall": 0.9844447194236055,
+        "f1_macro": 0.9680403398058498,
+        "roc_auc": 0.9989418854294048
+      }
+    }
+  ],
+  "val_mean_std": {
+    "accuracy": {
+      "mean": 0.9761291425992144,
+      "std": 0.010912581737484788
+    },
+    "precision": {
+      "mean": 0.9446419173820827,
+      "std": 0.017544068250780216
+    },
+    "recall": {
+      "mean": 0.9748071270229688,
+      "std": 0.02056354944560804
+    },
+    "f1_macro": {
+      "mean": 0.9588682342044211,
+      "std": 0.018896155575237463
+    },
+    "roc_auc": {
+      "mean": 0.9976096409408224,
+      "std": 0.0026332214451008965
+    }
+  },
+  "test_mean_std": {
+    "accuracy": {
+      "mean": 0.9754247508621967,
+      "std": 0.011146406281887173
+    },
+    "precision": {
+      "mean": 0.9428129836032398,
+      "std": 0.018167251661073715
+    },
+    "recall": {
+      "mean": 0.974591303286474,
+      "std": 0.020498324977612482
+    },
+    "f1_macro": {
+      "mean": 0.9577494059387107,
+      "std": 0.019215419131695936
+    },
+    "roc_auc": {
+      "mean": 0.997562164715005,
+      "std": 0.002711491562434577
+    }
+  },
+  "test_confusion_matrices_per_seed": {
+    "42": [
+      [
+        307708,
+        6535
+      ],
+      [
+        166,
+        63695
+      ]
+    ]
+  },
+  "model_artifact_sha256": {
+    "h5": "05ebe0867bf4e28051e5eeae58d3e4e8416f3124b9f4c2403c30493893475d68",
+    "keras": "82367479aa2ff6d6a0be95f67852d9f0b245110be1d18655f03de1a5241311bc"
+  },
+  "n_features": 70,
+  "feature_names": [
+    "destination_port",
+    "flow_duration",
+    "total_fwd_packets",
+    "total_backward_packets",
+    "total_length_of_fwd_packets",
+    "total_length_of_bwd_packets",
+    "fwd_packet_length_max",
+    "fwd_packet_length_min",
+    "fwd_packet_length_mean",
+    "fwd_packet_length_std",
+    "bwd_packet_length_max",
+    "bwd_packet_length_min",
+    "bwd_packet_length_mean",
+    "bwd_packet_length_std",
+    "flow_bytes_per_s",
+    "flow_packets_per_s",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "flow_iat_max",
+    "flow_iat_min",
+    "fwd_iat_total",
+    "fwd_iat_mean",
+    "fwd_iat_std",
+    "fwd_iat_max",
+    "fwd_iat_min",
+    "bwd_iat_total",
+    "bwd_iat_mean",
+    "bwd_iat_std",
+    "bwd_iat_max",
+    "bwd_iat_min",
+    "fwd_psh_flags",
+    "fwd_urg_flags",
+    "fwd_header_length",
+    "bwd_header_length",
+    "fwd_packets_per_s",
+    "bwd_packets_per_s",
+    "min_packet_length",
+    "max_packet_length",
+    "packet_length_mean",
+    "packet_length_std",
+    "packet_length_variance",
+    "fin_flag_count",
+    "syn_flag_count",
+    "rst_flag_count",
+    "psh_flag_count",
+    "ack_flag_count",
+    "urg_flag_count",
+    "cwe_flag_count",
+    "ece_flag_count",
+    "down_per_up_ratio",
+    "average_packet_size",
+    "avg_fwd_segment_size",
+    "avg_bwd_segment_size",
+    "fwd_header_length1",
+    "subflow_fwd_packets",
+    "subflow_fwd_bytes",
+    "subflow_bwd_packets",
+    "subflow_bwd_bytes",
+    "init_win_bytes_forward",
+    "init_win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "active_mean",
+    "active_std",
+    "active_max",
+    "active_min",
+    "idle_mean",
+    "idle_std",
+    "idle_max",
+    "idle_min"
+  ],
+  "test_confusion_matrix_note": "Copied from the saved output of notebook 03 (the export had left this field empty)."
+}
