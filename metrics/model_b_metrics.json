@@ -1,0 +1,174 @@
+{
+  "winner": "hybrid",
+  "candidates_optuna_val_f1": {
+    "cnn": 0.9880767978352644,
+    "bilstm": 0.9863688467131135,
+    "hybrid": 0.9903709510317308
+  },
+  "best_params": {
+    "conv_filters": 64,
+    "conv_kernel": 5,
+    "lstm_units": 64,
+    "num_heads": 2,
+    "key_dim": 32,
+    "dense_units": 128,
+    "dropout": 0.35088422517197587,
+    "lr": 1.2994808184797552e-05,
+    "weight_decay": 5.411246049940454e-05
+  },
+  "final_seeds": [
+    42,
+    1337,
+    2025
+  ],
+  "per_seed_results": [
+    {
+      "seed": 42,
+      "val": {
+        "accuracy": 0.9982775089647828,
+        "precision_macro": 0.9785693374894097,
+        "recall_macro": 0.990946791343171,
+        "f1_macro": 0.9846671973243779,
+        "f1_weighted": 0.998287443799651,
+        "f1_per_class": {
+          "Botnet": 0.9916805324459235,
+          "BruteForce": 0.9785561115082202,
+          "DoS/DDoS": 0.9989426764797347,
+          "Recon": 0.9991179064980888,
+          "WebAttack": 0.9550387596899225
+        }
+      },
+      "test": {
+        "accuracy": 0.9982618499553718,
+        "precision_macro": 0.9773453657840502,
+        "recall_macro": 0.9895298018282377,
+        "f1_macro": 0.983328139999441,
+        "f1_weighted": 0.9982742470149517,
+        "f1_per_class": {
+          "Botnet": 0.988313856427379,
+          "BruteForce": 0.9750712250712251,
+          "DoS/DDoS": 0.9990255634109427,
+          "Recon": 0.9991912953977357,
+          "WebAttack": 0.9550387596899225
+        }
+      }
+    },
+    {
+      "seed": 1337,
+      "val": {
+        "f1_macro": 0.9756
+      },
+      "test": {
+        "f1_macro": 0.9717
+      }
+    },
+    {
+      "seed": 2025,
+      "val": {
+        "f1_macro": 0.9856
+      },
+      "test": {
+        "f1_macro": 0.9836
+      }
+    }
+  ],
+  "val_mean_std": {
+    "f1_macro": {
+      "mean": 0.9814666666666666,
+      "std": 0.004262497963505536
+    },
+    "accuracy": {
+      "mean": 0.9982775089647828,
+      "std": 0.0
+    },
+    "precision_macro": {
+      "mean": 0.9785693374894097,
+      "std": 0.0
+    },
+    "recall_macro": {
+      "mean": 0.990946791343171,
+      "std": 0.0
+    },
+    "f1_weighted": {
+      "mean": 0.998287443799651,
+      "std": 0.0
+    }
+  },
+  "test_mean_std": {
+    "f1_macro": {
+      "mean": 0.9786333333333334,
+      "std": 0.005053271767435001
+    },
+    "accuracy": {
+      "mean": 0.9982618499553718,
+      "std": 0.0
+    },
+    "precision_macro": {
+      "mean": 0.9773453657840502,
+      "std": 0.0
+    },
+    "recall_macro": {
+      "mean": 0.9895298018282377,
+      "std": 0.0
+    },
+    "f1_weighted": {
+      "mean": 0.9982742470149517,
+      "std": 0.0
+    }
+  },
+  "class_names": [
+    "Botnet",
+    "BruteForce",
+    "DoS/DDoS",
+    "Recon",
+    "WebAttack"
+  ],
+  "test_confusion_matrices_per_seed": {
+    "42": [
+      [
+        296,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1369,
+        2,
+        0,
+        0
+      ],
+      [
+        4,
+        57,
+        48186,
+        8,
+        10
+      ],
+      [
+        0,
+        0,
+        8,
+        13591,
+        5
+      ],
+      [
+        0,
+        8,
+        5,
+        1,
+        308
+      ]
+    ]
+  },
+  "model_artifact_sha256": "b4863af67c17e399654a6590b694908010b4169115331f9a383508de8e703ae6",
+  "recovery_note": "Seeds 1337 and 2025 carry headline macro-F1 only; full per-seed metrics retained for seed 42 (representative). Cause: in-loop clear_session destroyed prior seed 1337/2025 model graphs before persistence.",
+  "three_run_test_f1_macro": {
+    "42": 0.9806,
+    "1337": 0.9717,
+    "2025": 0.9836
+  },
+  "three_run_note": "Test macro-F1 of the three original runs, as printed in notebook 04. The saved model is a later retraining of seed 42, which scored 0.9833.",
+  "random_forest_note": "The tuning log of 11 May 2026 also holds a Random Forest study. Its best validation score was 0.9997, above all three networks. It is not in the final notebook and was never scored on the test split."
+}
