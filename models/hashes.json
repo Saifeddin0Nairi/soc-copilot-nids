@@ -1,0 +1,13 @@
+{
+  "metrics/cascade_metrics.json": "40524ac554b9baed12aa55ced29e6c713f04ecacf88e54c6b63cbe64c55c7e81",
+  "metrics/model_a_metrics.json": "e155baae4bfb609f84d3e8efce224fd19aeef85d34beda491a48828c3a30f161",
+  "metrics/model_b_metrics.json": "dc34400500f267a65f0b3eb8d5527a9faba6019cdcca8994c366c4fdc48c394c",
+  "models/class_names.json": "04585b1fa70df971f7fd0d7786a391f4939419129f777a749f3d0ba1f32681ca",
+  "models/feature_names.json": "d92131a1da2c6d711b3ed4ab8edaa48c287a2858e80e19a00f31a305db7bc0b6",
+  "models/model_a_best.keras": "82367479aa2ff6d6a0be95f67852d9f0b245110be1d18655f03de1a5241311bc",
+  "models/model_b_best.keras": "b4863af67c17e399654a6590b694908010b4169115331f9a383508de8e703ae6",
+  "models/scaler_params.json": "8485e2c410e0c17ff8e7b31777155be44bfdb583585fe5daa8593892a1513381",
+  "reports/perm_importance_a.csv": "a46657bc6c128fe68cf765de91815c9fc7e0e2d56d8a0bc86970fb6db32d4b43",
+  "reports/perm_importance_b.csv": "eb43db487749acf6dde0afed213dcb421ddc79ba53214e99a572fc8a3d85fa8d",
+  "sample_flows.csv": "4a1a0a8ad54d875d34f9f9e0b9a155afacab753ae5b7dc00f120a5840d0ccdbc"
+}

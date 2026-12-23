@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#00ff9c"
+backgroundColor = "#07090d"
+secondaryBackgroundColor = "#0f141c"
+textColor = "#d6e0ec"
+font = "monospace"
+
+[server]
+# There is no login, so only this machine can open the dashboard
+address = "127.0.0.1"
+# Refuse large files before they are read into memory (MB)
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
