@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+# CICIDS2017 is too large for git, see the README for the link
+data/
+*.parquet

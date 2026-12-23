@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# These files are checked by SHA-256, so git must never change their bytes
+models/** -text
+metrics/** -text
+reports/** -text
+sample_flows.csv -text
+*.keras binary
+*.pdf binary
+*.png binary

@@ -1,0 +1,10 @@
+# The notebooks ran on Google Colab with Python 3.12 in May 2026.
+tensorflow==2.20.0
+numpy==2.0.2
+optuna==4.8.0
+scikit-learn
+imbalanced-learn
+pandas
+pyarrow
+matplotlib
+seaborn
